@@ -33,9 +33,9 @@
   {
     "objectID": "resume.html",
     "href": "resume.html",
-    "title": "Isaac Newtons’s CV",
+    "title": "Resume",
     "section": "",
-    "text": "Physicist, Mathematician, Cambridge professor.\n\nisaac@applesdofall.org | My wikipedia page\n\n\n\nStanding on the shoulders of giants\n\n\nLaws of motion, gravitation, minting coins, disliking Robert Hooke\n\n\n\nCooling, power series, optics, alchemy, planetary motions, apples.\n\n\n\n\n1654-1660 The King’s School, Grantham.\nJune 1661 - now Trinity College, Cambridge\n\nSizar\n\n1667 - death Trinity College, Cambridge\n\nFellow\n\n\n\n\n2012 President, Royal Society, London, UK\nAssociate, French Academy of Science, Paris, France\n\n\n\n\n\n\n1669 Newton Sir I, De analysi per æquationes numero terminorum infinitas.\n1669 Lectiones opticæ.\netc. etc. etc.\n\n\n\n2012 Infinitesimal calculus for solutions to physics problems, SMBC patent 001\n\n\n\n\n1600 Royal Mint, London\n\nWarden\nMinted coins\n\n1600 Lucasian professor of Mathematics, Cambridge University"
+    "text": "Email | LinkedIn | GitHub Download PDF Resume"
   },
   {
     "objectID": "resume.html#currently",
@@ -47,9 +47,9 @@
   {
     "objectID": "resume.html#education",
     "href": "resume.html#education",
-    "title": "Isaac Newtons’s CV",
-    "section": "",
-    "text": "1654-1660 The King’s School, Grantham.\nJune 1661 - now Trinity College, Cambridge\n\nSizar\n\n1667 - death Trinity College, Cambridge\n\nFellow"
+    "title": "Resume",
+    "section": "Education",
+    "text": "Education\n\nBrigham Young University–Idaho\nBachelor’s Degree in Business Analytics\nSeptember 2021 – Expected July 2027\n\nGPA: 3.9 / 4.0\nRelevant coursework: SQL, Data Science Programming, Intermediate Statistics"
   },
   {
     "objectID": "resume.html#awards",
@@ -300,9 +300,9 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "about me",
+    "title": "Hailey Ryan",
     "section": "",
-    "text": "MarkDown Basics"
+    "text": "Hi! I’m Hailey Ryan, a Business Analytics student at Brigham Young University–Idaho with a passion for technology, problem-solving, and using data to make meaningful business decisions.\nI enjoy taking complex datasets and turning them into insights that are both understandable and actionable. My background combines programming, statistical analysis, business strategy, and leadership, allowing me to approach problems from both a technical and business perspective."
   },
   {
     "objectID": "index.html#title-2-header",
@@ -363,5 +363,68 @@
       "Story Telling",
       "Project 3"
     ]
+  },
+  {
+    "objectID": "index.html#welcome",
+    "href": "index.html#welcome",
+    "title": "Hailey Ryan",
+    "section": "",
+    "text": "Hi! I’m Hailey Ryan, a Business Analytics student at Brigham Young University–Idaho with a passion for technology, problem-solving, and using data to make meaningful business decisions.\nI enjoy taking complex datasets and turning them into insights that are both understandable and actionable. My background combines programming, statistical analysis, business strategy, and leadership, allowing me to approach problems from both a technical and business perspective."
+  },
+  {
+    "objectID": "index.html#what-i-do",
+    "href": "index.html#what-i-do",
+    "title": "Hailey Ryan",
+    "section": "What I Do",
+    "text": "What I Do\nI am particularly interested in business intelligence, data analytics, and process improvement. I enjoy exploring how businesses can use data to improve efficiency, identify opportunities, and make more informed decisions.\nMy technical skills include:\n\nProgramming & Data Analysis: Python, R, and SQL\nBusiness Intelligence: Power BI, Tableau, and Excel\nData Science: Machine learning, statistical analysis, data cleaning, and visualization\nBusiness Analytics: KPI development, forecasting, and process improvement"
+  },
+  {
+    "objectID": "index.html#my-experience",
+    "href": "index.html#my-experience",
+    "title": "Hailey Ryan",
+    "section": "My Experience",
+    "text": "My Experience\nOne of my most valuable experiences was participating in a university engagement project with Micron Technology. During this project, I worked with over 300,000 rows of semiconductor manufacturing data, helped identify an equipment bottleneck, and collaborated on a sensitivity analysis tool to forecast changes in manufacturing throughput.\nBeyond my technical experience, my background in customer service management and snowboard instruction has helped me develop strong leadership, communication, adaptability, and problem-solving skills. I believe these skills are just as important as technical knowledge when it comes to delivering meaningful results."
+  },
+  {
+    "objectID": "index.html#a-little-about-me",
+    "href": "index.html#a-little-about-me",
+    "title": "Hailey Ryan",
+    "section": "A Little About Me",
+    "text": "A Little About Me\nOutside of academics and work, I love spending time outdoors, snowboarding, surfing, hiking, and camping. I also enjoy playing guitar, traveling, and learning new skills.\nI spent 18 months living as a full-time missionary for the Church of Jesus Christ of Latter-Day Saints in Buenos Aires, Argentina, where I developed my Spanish language skills and gained a greater appreciation for different cultures and perspectives.\nI am naturally curious and enjoy challenging myself, whether that means learning a new programming language, solving a complicated business problem, or developing a new skill outside of work."
+  },
+  {
+    "objectID": "index.html#lets-connect",
+    "href": "index.html#lets-connect",
+    "title": "Hailey Ryan",
+    "section": "Let’s Connect!",
+    "text": "Let’s Connect!\nI am currently pursuing opportunities in data analytics, business intelligence, and related technical fields where I can continue learning and contribute to meaningful projects.\n\nView My Resume\nLinkedIn\nGitHub\nEmail Me\n\nMarkDown Basics"
+  },
+  {
+    "objectID": "resume.html#analytics-technical-projects",
+    "href": "resume.html#analytics-technical-projects",
+    "title": "Resume",
+    "section": "Analytics & Technical Projects",
+    "text": "Analytics & Technical Projects\n\nMicron University Engagement Project\nApril 2026 – July 2026 | Remote\n\nCleaned 14 weeks of semiconductor manufacturing data containing over 300,000 rows using SQL and Power BI.\nIdentified an equipment bottleneck in the wet process section of semiconductor manufacturing, contributing to improvements in fabrication productivity.\nCreated Power BI visualizations to communicate manufacturing insights.\nCollaborated on an Excel sensitivity analysis tool, including a dashboard and Gantt chart, to forecast changes in throughput based on equipment and recipe refinements.\n\n\n\nSQL Projects\nSeptember 2025 – April 2026\n\nDeveloped advanced SQL queries using joins, window functions (ROW_NUMBER and LEAD), and common table expressions (CTEs) to assess customer purchasing behavior.\nCreated data transformations to distribute monthly sales into weekly periods using proportional allocation and rounding logic.\nAnalyzed business data using aggregate functions and conditional logic.\n\n\n\nPower BI Business Analytics Projects\nJanuary 2026 – April 2026\n\nAnalyzed sales and customer data to identify trends, top-performing products, and profitability drivers.\nDeveloped interactive dashboards to support acquisition recommendations using KPIs such as total sales, gross margin percentage, and customer distribution.\nCommunicated analytical insights and investment recommendations to non-technical stakeholders.\nEvaluated year-over-year growth and performance patterns to identify business opportunities and risks."
+  },
+  {
+    "objectID": "resume.html#professional-experience",
+    "href": "resume.html#professional-experience",
+    "title": "Resume",
+    "section": "Professional Experience",
+    "text": "Professional Experience\n\nStarlight Retreat\nCustomer Service Manager\nMay 2025 – Present | Island Park, Idaho (Hybrid)\n\nManaged 30+ nightly bookings and supported 100–200 nightly guests using ResNexus and third-party booking platforms.\nManaged customer relations and reviews, helping reduce refund and cancellation rates.\nDesigned customer service procedures for team members, contributing to an average customer rating of 4.5/5.\n\n\n\nKelly Canyon\nSnowboard Instructor\nJanuary 2026 – Present | Ririe, Idaho\n\nInstructed groups of 1–10 students while maintaining a safe and engaging learning environment.\nProvided personalized instruction to students ranging from 7 to 50 years old across various skill levels.\nHelped students progress from beginner to intermediate skill levels within 3–4 total instruction hours."
+  },
+  {
+    "objectID": "resume.html#technical-skills",
+    "href": "resume.html#technical-skills",
+    "title": "Resume",
+    "section": "Technical Skills",
+    "text": "Technical Skills\n\n\n\n\n\n\n\nCategory\nSkills\n\n\n\n\nProgramming\nPython, R, SQL\n\n\nBusiness Intelligence\nPower BI, Tableau\n\n\nSpreadsheet Analytics\nMicrosoft Excel\n\n\nData Analytics\nData Cleaning, Statistical Analysis, Data Visualization\n\n\nBusiness Analytics\nForecasting, KPI Analysis, Process Improvement\n\n\nLanguages\nSpanish"
+  },
+  {
+    "objectID": "resume.html#additional-experience-achievements",
+    "href": "resume.html#additional-experience-achievements",
+    "title": "Resume",
+    "section": "Additional Experience & Achievements",
+    "text": "Additional Experience & Achievements\n\nVolunteer Missionary Service\nThe Church of Jesus Christ of Latter-day Saints\nBuenos Aires, Argentina | 18 Months\n\nCompleted 18 months of volunteer missionary service in Argentina.\n\n\nReturn to Homepage"
   }
 ]

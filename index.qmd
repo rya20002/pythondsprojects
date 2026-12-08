@@ -4,7 +4,49 @@ subtitle: "my data science portfolio"
 # use quarto markdown to 
 ---
 
-# Title 1 Header
-## Title 2 Header
+---
+title: "Hailey Ryan"
+subtitle: "Business Analytics | Data Science | Business Intelligence"
+---
+
+## Welcome!
+
+Hi! I'm Hailey Ryan, a Business Analytics student at Brigham Young University–Idaho with a passion for technology, problem-solving, and using data to make meaningful business decisions.
+
+I enjoy taking complex datasets and turning them into insights that are both understandable and actionable. My background combines programming, statistical analysis, business strategy, and leadership, allowing me to approach problems from both a technical and business perspective.
+
+## What I Do
+
+I am particularly interested in business intelligence, data analytics, and process improvement. I enjoy exploring how businesses can use data to improve efficiency, identify opportunities, and make more informed decisions.
+
+My technical skills include:
+
+- **Programming & Data Analysis:** Python, R, and SQL
+- **Business Intelligence:** Power BI, Tableau, and Excel
+- **Data Science:** Machine learning, statistical analysis, data cleaning, and visualization
+- **Business Analytics:** KPI development, forecasting, and process improvement
+
+## My Experience
+
+One of my most valuable experiences was participating in a university engagement project with Micron Technology. During this project, I worked with over 300,000 rows of semiconductor manufacturing data, helped identify an equipment bottleneck, and collaborated on a sensitivity analysis tool to forecast changes in manufacturing throughput.
+
+Beyond my technical experience, my background in customer service management and snowboard instruction has helped me develop strong leadership, communication, adaptability, and problem-solving skills. I believe these skills are just as important as technical knowledge when it comes to delivering meaningful results.
+
+## A Little About Me
+
+Outside of academics and work, I love spending time outdoors, snowboarding, surfing, hiking, and camping. I also enjoy playing guitar, traveling, and learning new skills.
+
+I spent 18 months living as a full-time missionary for the Church of Jesus Christ of Latter-Day Saints in Buenos Aires, Argentina, where I developed my Spanish language skills and gained a greater appreciation for different cultures and perspectives.
+
+I am naturally curious and enjoy challenging myself, whether that means learning a new programming language, solving a complicated business problem, or developing a new skill outside of work.
+
+## Let's Connect!
+
+I am currently pursuing opportunities in data analytics, business intelligence, and related technical fields where I can continue learning and contribute to meaningful projects.
+
+- [View My Resume](resume.html)
+- [LinkedIn](https://www.linkedin.com/in/hailey-ryan/)
+- [GitHub](https://github.com/rya20002)
+- [Email Me](mailto:hailey.ryan1@gmail.com)
 
 [MarkDown Basics](https://quarto.org/docs/authoring/markdown-basics.html#links-images)

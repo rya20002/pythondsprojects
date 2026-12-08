@@ -1,89 +1,105 @@
 ---
 layout: cv
-title: Isaac Newtons's CV
+title: Hailey Ryan Resume
+project:
+    type: website
+    output-dir: docs
+    resources: - Hailey_Ryan_Resume.pdf
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
+---
+title: "Resume"
+subtitle: "Hailey Ryan | Business Analytics"
+toc: true
+toc-depth: 2
+---
 
-<div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
-</div>
-
-
-## Currently
-
-Standing on the shoulders of giants
-
-### Specialized in
-
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
-
-
-### Research interests
-
-Cooling, power series, optics, alchemy, planetary motions, apples.
-
+[Email](mailto:hailey.ryan1@gmail.com) | [LinkedIn](https://www.linkedin.com/in/hailey-ryan/) | [GitHub](https://github.com/rya20002)
+[Download PDF Resume](Hailey_Ryan_Resume.pdf){.btn .btn-primary}
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+### Brigham Young University–Idaho
 
-`June 1661 - now`
-__Trinity College, Cambridge__
+**Bachelor's Degree in Business Analytics**  
+September 2021 – Expected July 2027
 
-- Sizar
+- GPA: 3.9 / 4.0
+- Relevant coursework: SQL, Data Science Programming, Intermediate Statistics
 
-`1667 - death`
-__Trinity College, Cambridge__
+## Analytics & Technical Projects
 
-- Fellow
+### Micron University Engagement Project
+
+*April 2026 – July 2026 | Remote*
+
+- Cleaned 14 weeks of semiconductor manufacturing data containing over 300,000 rows using SQL and Power BI.
+- Identified an equipment bottleneck in the wet process section of semiconductor manufacturing, contributing to improvements in fabrication productivity.
+- Created Power BI visualizations to communicate manufacturing insights.
+- Collaborated on an Excel sensitivity analysis tool, including a dashboard and Gantt chart, to forecast changes in throughput based on equipment and recipe refinements.
+
+### SQL Projects
+
+*September 2025 – April 2026*
+
+- Developed advanced SQL queries using joins, window functions (ROW_NUMBER and LEAD), and common table expressions (CTEs) to assess customer purchasing behavior.
+- Created data transformations to distribute monthly sales into weekly periods using proportional allocation and rounding logic.
+- Analyzed business data using aggregate functions and conditional logic.
+
+### Power BI Business Analytics Projects
+
+*January 2026 – April 2026*
+
+- Analyzed sales and customer data to identify trends, top-performing products, and profitability drivers.
+- Developed interactive dashboards to support acquisition recommendations using KPIs such as total sales, gross margin percentage, and customer distribution.
+- Communicated analytical insights and investment recommendations to non-technical stakeholders.
+- Evaluated year-over-year growth and performance patterns to identify business opportunities and risks.
+
+## Professional Experience
+
+### Starlight Retreat
+
+**Customer Service Manager**  
+May 2025 – Present | Island Park, Idaho (Hybrid)
+
+- Managed 30+ nightly bookings and supported 100–200 nightly guests using ResNexus and third-party booking platforms.
+- Managed customer relations and reviews, helping reduce refund and cancellation rates.
+- Designed customer service procedures for team members, contributing to an average customer rating of 4.5/5.
+
+### Kelly Canyon
+
+**Snowboard Instructor**  
+January 2026 – Present | Ririe, Idaho
+
+- Instructed groups of 1–10 students while maintaining a safe and engaging learning environment.
+- Provided personalized instruction to students ranging from 7 to 50 years old across various skill levels.
+- Helped students progress from beginner to intermediate skill levels within 3–4 total instruction hours.
+
+## Technical Skills
+
+| Category | Skills |
+|---|---|
+| Programming | Python, R, SQL |
+| Business Intelligence | Power BI, Tableau |
+| Spreadsheet Analytics | Microsoft Excel |
+| Data Analytics | Data Cleaning, Statistical Analysis, Data Visualization |
+| Business Analytics | Forecasting, KPI Analysis, Process Improvement |
+| Languages | Spanish |
+
+## Additional Experience & Achievements
+
+### Volunteer Missionary Service
+
+**The Church of Jesus Christ of Latter-day Saints**  
+Buenos Aires, Argentina | 18 Months
+
+- Completed 18 months of volunteer missionary service in Argentina.
+
+---
+
+[Return to Homepage](index.html)
 
 
 
-## Awards
+<!--
 
-`2012`
-President, *Royal Society*, London, UK
-
-Associate, *French Academy of Science*, Paris, France
-
-
-
-## Publications
-
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
-
-### Journals
-
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
-
-`1669`
-Lectiones opticæ.
-
-etc. etc. etc.
-
-### Patents
-
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
-
-
-## Occupation
-
-`1600`
-__Royal Mint__, London
-
-- Warden
-- Minted coins
-
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
-
-
-
-<!-- ### Footer
-
-Last updated: May 2013 -->
+Last updated: December 2026 -->
